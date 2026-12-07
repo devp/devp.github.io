@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Apps · Dev Purkayastha</title>
+<style>
+  :root { color-scheme: light dark; --fg: #222; --muted: #666; --bg: #fdfcf8; --rule: #ddd; --link: #0b5cad; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6e6e6; --muted: #999; --bg: #161616; --rule: #333; --link: #7db7ff; } }
+  body { font: 16px/1.5 system-ui, sans-serif; color: var(--fg); background: var(--bg); max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .25rem; }
+  h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 2.25rem 0 .5rem; border-bottom: 1px solid var(--rule); padding-bottom: .25rem; }
+  p.lede { color: var(--muted); margin: 0 0 1rem; }
+  a { color: var(--link); }
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: .9rem; }
+  dt a { text-decoration: none; }
+  dt a:hover { text-decoration: underline; }
+  dt small { font-weight: 400; color: var(--muted); font-family: ui-monospace, monospace; font-size: .8rem; margin-left: .4rem; }
+  dd { margin: .1rem 0 0; }
+  footer { margin-top: 3rem; font-size: .85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<h1>Apps</h1>
+<p class="lede">Small, offline-first web apps, mostly phone-shaped and installable to the home screen. Most were built with an LLM's help on a no-build starter I call pizza-starter. Your data stays in your browser unless you connect something.</p>
+
+<h2>Lists &amp; tasks</h2>
+<dl>
+  <dt><a href="https://ttr.dzza.workers.dev/">ttr</a> <small>task task resolution</small></dt>
+  <dd>Clear an overfull Todoist list on the subway: one card at a time, one tap per decision, and nothing is sent until Apply.</dd>
+  <dt><a href="https://forgotodo.dzza.workers.dev/">forgotodo</a> <small>forgetting things done</small></dt>
+  <dd>A to-do list with Palm Pilot / Newton manners: LCD-green screen, outlined buttons, dotted rules. It can fetch today's Todoist and Calendar items.</dd>
+  <dt><a href="https://carousel.dzza.workers.dev/">carousel</a></dt>
+  <dd>A deck of links you shared from your phone. Swipe through, tap to read in a frame, and each one is gone after you read it. Early-web themes.</dd>
+  <dt><a href="https://supper.dzza.workers.dev/">Supper Deck</a></dt>
+  <dd>A meal planner for a kitchen that already has its recipes. Swipe one dish at a time onto the week's open nights. It tracks the pantry and builds a shopping list grouped by store.</dd>
+</dl>
+
+<h2>Writing &amp; reflection</h2>
+<dl>
+  <dt><a href="https://detype.dzza.workers.dev/">detype</a></dt>
+  <dd>Morning-pages freewriting. Type a line, press Enter, and it drifts up and fades. One page a day to look back on.</dd>
+  <dt><a href="https://gemdrafter.dzza.workers.dev/">gemdrafter</a></dt>
+  <dd>A drafting table for gemtext, aimed at smol.pub. It previews posts the way a Gemini client shows them, keeps checkpoints, and exports the file smol.pub's uploader expects.</dd>
+  <dt><a href="https://compass-rose.dzza.workers.dev/">compass-rose</a></dt>
+  <dd>A thought record shaped like a compass: situation, thoughts, feelings, behavior. Connect what led to what, then turn loops into something to test. Stays on your device.</dd>
+</dl>
+
+<h2>Toys &amp; tables</h2>
+<dl>
+  <dt><a href="https://glyfx.dzza.workers.dev/">glyfx</a></dt>
+  <dd>A reflective symbol-discovery toy. Distill a glyph from slow strokes, swipe for an oracle's glyph, or cast six swipes, then seal what it means to you in a ledger.</dd>
+  <dt><a href="https://draw1.dzza.workers.dev/">draw1</a></dt>
+  <dd>Random tables as decks. Paste in lines, hold to draw one.</dd>
+  <dt><a href="https://concierge.dzza.workers.dev/">concierge</a></dt>
+  <dd>An homage to Songza's 2014 concierge: <em>It's Wednesday afternoon. Play music for…</em> It runs on mock data behind one seam, so it can be about something other than music.</dd>
+</dl>
+
+<h2>REPLs for pizza rats</h2>
+<p class="lede">Try a language in your phone browser, offline. Interpreters and reference docs are vendored.</p>
+<dl>
+  <dt><a href="https://lil.dzza.workers.dev/">lil</a></dt>
+  <dd>Lil, the scripting language of Decker. Unofficial, built on John Earnest's MIT-licensed interpreter.</dd>
+  <dt><a href="https://pl.dzza.workers.dev/">prolog</a></dt>
+  <dd>Prolog, on Tau Prolog.</dd>
+  <dt><a href="https://lisp.dzza.workers.dev/">lisp</a></dt>
+  <dd>Clojure for now, on Scittle.</dd>
+</dl>
+
+<h2>Utilities &amp; decks</h2>
+<dl>
+  <dt><a href="https://qr.dzza.workers.dev/">qr</a></dt>
+  <dd>A QR code for any URL or text, drawn in the browser. Use <code>?q=…</code>, or open it bare for a form.</dd>
+  <dt><a href="gallery/snv-v260812.html">Spanish Castle Magic</a></dt>
+  <dd>A Decker campaign log and lore deck for a <em>Scum &amp; Villainy</em> game.</dd>
+</dl>
+
+<footer><a href="./">Dev Purkayastha</a> · last updated December 2026</footer>
+</body>
+</html>
